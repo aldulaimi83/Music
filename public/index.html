@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Youooo Music Control</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section id="loginView" class="panel" hidden>
+        <div class="brand">
+          <div class="mark">Y</div>
+          <div>
+            <h1>Youooo Music Control</h1>
+            <p>Private Mac remote</p>
+          </div>
+        </div>
+
+        <form id="loginForm" class="stack">
+          <label for="pin">PIN</label>
+          <input id="pin" name="pin" type="password" inputmode="numeric" autocomplete="current-password" placeholder="Enter PIN" required>
+          <button type="submit">Unlock</button>
+        </form>
+
+        <p id="loginMessage" class="message" role="status"></p>
+      </section>
+
+      <section id="controlView" class="panel" hidden>
+        <div class="topbar">
+          <div class="brand compact">
+            <div class="mark">Y</div>
+            <div>
+              <h1>Youooo Music Control</h1>
+              <p>music.youooo.com</p>
+            </div>
+          </div>
+          <button id="logoutButton" class="ghost" type="button">Logout</button>
+        </div>
+
+        <form id="searchForm" class="search">
+          <input id="searchInput" type="search" placeholder="Search YouTube Music" autocomplete="off" required>
+          <button type="submit">Search</button>
+        </form>
+
+        <div class="controls" aria-label="Music controls">
+          <button class="control secondary" data-command="previous" type="button">Previous</button>
+          <button class="control primary" data-command="playpause" type="button">Play/Pause</button>
+          <button class="control secondary" data-command="next" type="button">Next</button>
+          <button class="control" data-command="volumedown" type="button">Volume Down</button>
+          <button class="control" data-command="volumeup" type="button">Volume Up</button>
+          <button class="control danger" data-command="mute" type="button">Mute</button>
+        </div>
+
+        <p id="controlMessage" class="message" role="status"></p>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
